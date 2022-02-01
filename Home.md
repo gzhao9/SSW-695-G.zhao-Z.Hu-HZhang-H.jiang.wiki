@@ -5,16 +5,14 @@ This is where you would provide a brief description of the project, at most 2 pa
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:
-- Project Manager:
-- Development Lead:
-- Architect:
-- Developers:
-- DevOps lead:
-- Test Lead:
-- UX Designer:
-- Risk Management:
-- Requirements Engineer:
+- Project Lead: Gengwu Zhao
+- Project Manager: Hao Jiang
+- Architect: Hengyuan Zhang
+- Developers: Hengyuan Zhang, Gengwu Zhao, Shengping, Xu
+- DevOps lead: Zhiang Hu
+- Test Lead: Hao Jiang
+- UX Designer: Shengping Xu
+- Requirements Engineer: Zhiang HU
 
 ## Communications Plan
 
