@@ -17,7 +17,8 @@ The roles vary for each type of product and, for small project teams, folks will
 ## Communications Plan
 
 ### Working team meetings
-1.28In this meeting, the team members decided on the name of the project and analyzed some functions that the project needed to implement.
+1.28
+In this meeting, the team members decided on the name of the project and analyzed some functions that the project needed to implement.
 ### Issues meetings
 If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
 
