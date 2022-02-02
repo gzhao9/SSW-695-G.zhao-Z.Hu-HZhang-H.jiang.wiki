@@ -1,5 +1,5 @@
 ## Project Overview
-This project name is Calorie Shopping, which is a kind of meal plan application. In Calorie Shopping, users can get their day's exercise, their quality of sleep at night, this app will recommend some food for their to choose according to their requirement, such as if users want to lose weight, Calorie Shopping will show they some low-calorie foods.
+This project name is **Calorie Shopping**, which is a kind of meal plan application. In Calorie Shopping, users can get their day's exercise, their quality of sleep at night, this app will recommend some food for their to choose according to their requirement, such as if users want to lose weight, Calorie Shopping will show they some low-calorie foods.
 
 ## Roles
 
