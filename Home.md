@@ -1,5 +1,5 @@
 ## Project Overview
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+This project name is Calorie Shopping, which is a kind of meal plan application. In Calorie Shopping, users can get their day's exercise, their quality of sleep at night, this app will recommend some food for their to choose according to their requirement, such as if users want to lose weight, Calorie Shopping will show they some low-calorie foods.
 
 ## Roles
 
