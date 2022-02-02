@@ -8,7 +8,7 @@ The roles vary for each type of product and, for small project teams, folks will
 - Project Lead: _Gengwu Zhao_
 - Project Manager: _Hao Jiang_
 - Architect: _Hengyuan Zhang_
-- Developers: _Hengyuan Zhang, Gengwu Zhao, Shengping, Xu_
+- Developers: _Hengyuan Zhang, Gengwu Zhao, Shengping Xu_
 - DevOps lead: _Zhiang Hu_
 - Test Lead: _Hao Jiang_
 - UX Designer: _Shengping Xu_
