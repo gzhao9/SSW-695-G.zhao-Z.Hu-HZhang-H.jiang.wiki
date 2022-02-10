@@ -2,7 +2,19 @@
 
 # Technology Stack
 ## Languages
+JavaScript
+
+Python
+
 ## Tools
+Pycharm
+
+VSCode
+
+Chrome
+
+Github
+
 ## Infrastructure
 # Solution Design
 ## High-level Context view
