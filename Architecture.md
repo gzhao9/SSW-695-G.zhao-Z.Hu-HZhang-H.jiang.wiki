@@ -16,10 +16,11 @@ The Calorie Shopping will be a web application on smartphone. Our target users a
 
 # Solution Design
 ## High-level Context view
-Here is a sample view:
-
 
 ## Container view
+
+## Component diagram
+
 # Non-functional requirements
 ### Accessibility
 
