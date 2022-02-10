@@ -2,20 +2,18 @@
 
 # Technology Stack
 ## Languages
-JavaScript
-
-Python
+* JavaScript 
+* Python
 
 ## Tools
-Pycharm
-
-VSCode
-
-Chrome
-
-Github
+* Pycharm
+* VSCode
+* Chrome
+* Github
 
 ## Infrastructure
+* Google Cloud Service
+
 # Solution Design
 ## High-level Context view
 Here is a sample view:
@@ -23,47 +21,42 @@ Here is a sample view:
 
 ## Container view
 # Non-functional requirements
-Accessibility
+## Accessibility
 
-When people input wrong spelling when searching for food information, the system should correct it.
+1. When people input wrong spelling when searching for food information, the system should correct it.
 
-Availability
+## Availability
 
-The app should be available 24 hours per day and 7 days per week unless the server is under maintenance.
+1. The app should be available 24 hours per day and 7 days per week unless the server is under maintenance.
 
-If the system breaks down, it should be restarted in 20 seconds.
+2. If the system breaks down, it should be restarted in 20 seconds.
 
-Performance
+## Performance
 
-While users login, the main page should be shown in 3 seconds.
+1. While users login, the main page should be shown in 3 seconds.
 
-Response time should be less than 3 seconds while the user searches for information about the food.
+2. Response time should be less than 3 seconds while the user searches for information about the food.
 
-The database of food should store more than 2000 data.
+3. The database of food should store more than 2000 data.
 
-The database of users should store more than 5000 users.
+4. The database of users should store more than 5000 users.
 
-Privacy
+## Privacy
 
-Users' information should be hidden unless they want to show out.
+1. Users' information should be hidden unless they want to show out.
 
-Quality
+## Scalability
 
+1. The server should serve at least 1,000 users simultaneously.
 
-Scalability
+## Usability
 
-The server should serve at least 1,000 users simultaneously.
+1. The users should be able to use this application without extra training.
 
-Usability
+2. 80% of the users will realize this is a meal plan for them within 30 seconds when they first see this application.
 
-The users should be able to use this application without extra training.
+## Security
 
-80% of the users will realize this is a meal plan for them within 30 seconds when they first see this application.
+1. Users’ can only find their own information.
 
-Security
-
-Users’ can only find their own information.
-
-Ensure users’ account security.
-
-# Assumptions
+2. Ensure users’ account security.
