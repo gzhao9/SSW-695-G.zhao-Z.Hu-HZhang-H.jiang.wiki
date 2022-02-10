@@ -21,7 +21,7 @@ The Calorie Shopping will be a web application on smartphone. Our target users a
 ## Container view
 ![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/Container%20diagram.png?raw=true)
 ## Component diagram
-
+![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/Component%20diagram.png?raw=true)
 # Non-functional requirements
 ### Accessibility
 
