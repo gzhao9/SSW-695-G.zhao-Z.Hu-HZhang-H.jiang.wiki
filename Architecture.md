@@ -16,6 +16,7 @@ The Calorie Shopping will be a web application on smartphone. Our target users a
 * Google Cloud Service
 
 # Solution Design
+Calories Shopping will ask new users for their height, weight, age and gender, by using Microsoft E-mail for register, then show them their body fat percentage. After that, the account will link to MySql database. This application's main page is build in React, users can select calculation function, recommendation function, etc. The backend is build by Flask framework, in these components, the information will read and write with MySql database, obtain exercise consumption from external components such as Healthy in IOS.
 ## High-level Context view
 ![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/System%20Context%20diagram.png?raw=true)
 ## Container view
