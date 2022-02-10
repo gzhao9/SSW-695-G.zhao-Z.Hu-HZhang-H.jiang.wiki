@@ -9,7 +9,8 @@ The Calorie Shopping will be a web application on smartphone. Our target users a
 * Pycharm
 * VSCode
 * Chrome
-* Github
+* Flask
+* React
 
 ## Infrastructure
 * Google Cloud Service
