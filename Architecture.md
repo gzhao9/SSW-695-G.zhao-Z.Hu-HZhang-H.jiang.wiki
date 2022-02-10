@@ -1,5 +1,5 @@
 # Overview
-
+The Calorie Shopping will be a web application on smartphone. Our target users are those who want to gain a healthy diet in life, fitness people, and fat loss people. Users need to register their account through email, and new users need to input their nickname, age, gender, height and weight, and input this information to calculate the body fat rate according to the user's information. Users can choose diets according to their body fat rate: maintain the current body shape, gain muscle and lose fat. Before creating a meal plan, users need to fill in their physical information, such as whether they have allergies to certain foods. All the information of our users, detailed parameters of the food will be stored in a cloud server.
 # Technology Stack
 ## Languages
 * JavaScript 
