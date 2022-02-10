@@ -17,8 +17,7 @@ The Calorie Shopping will be a web application on smartphone. Our target users a
 
 # Solution Design
 ## High-level Context view
-![](images/System Context diagram.png)
-https://docs.google.com/drawings/d/1VpdyNHA4du-XChCRO2IexzaLcjZHvwD5z3oAyrkbjhE/edit?usp=drive_web&ouid=111035085926925634765
+images/System Context diagram.png
 ## Container view
 
 ## Component diagram
