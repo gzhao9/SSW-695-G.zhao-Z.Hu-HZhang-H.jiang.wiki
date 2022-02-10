@@ -43,10 +43,15 @@ Scalability
 The server should serve at least 1,000 users simultaneously.
 
 Usability
+
 The users should be able to use this application without extra training.
+
 80% of the users will realize this is a meal plan for them within 30 seconds when they first see this application.
+
 Security
+
 Users’ can only find their own information.
+
 Ensure users’ account security.
 
 # Assumptions
