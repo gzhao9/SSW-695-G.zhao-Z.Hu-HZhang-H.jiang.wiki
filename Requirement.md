@@ -32,3 +32,5 @@ As a user, I want to software can remind me to update my body data so that my di
 As a user, I want to  record the calories consumed through exercise, so the system can better analyze the user's personal situation.
 
 As a user, I want to  upload the nutritional distribution of food intake, so I can get more reasonable recommended food.
+
+As a user, I want to  upload the information about my physical condition and sports condition from the intelligent device, so it can make the system better recommend.
