@@ -4,6 +4,7 @@ We hope that through this software to help users to establish a healthy eating p
 Our stakeholders are users, developers.
 
 Aspects we pay more attention to:
+
 1.Statistics and calculation of calorie intake and consumption.
 
 2.Classification and analysis of food types.
