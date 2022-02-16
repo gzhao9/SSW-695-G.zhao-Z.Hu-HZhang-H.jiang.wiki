@@ -25,7 +25,7 @@ As a user, I want to mark the foods I favor so that I can complete the recommend
 
 As a user, I want to mark the foods I hate so that I can complete the recommended diet plan more easily.
 
-As a user, I want to
+As a user, I want to 
 
 As a user, I want to
 
