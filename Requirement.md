@@ -31,10 +31,10 @@ Aspects we pay more attention to:
 
 9. As a user, I want to  record the calories consumed through exercise, so the system can better analyze the user's personal situation.
 
- 10. As a user, I want to  upload the nutritional distribution of food intake, so I can get more reasonable recommended food.
+10. As a user, I want to  upload the nutritional distribution of food intake, so I can get more reasonable recommended food.
 
- 11. As a user, I want to  upload the information about my physical condition and sports condition from the intelligent device, so it can make the system better recommend.
+11. As a user, I want to  upload the information about my physical condition and sports condition from the intelligent device, so it can make the system better recommend.
 
- 12. As a user, I want to calculate the calorie content of each meal so that I can adjust my calorie intake for the next meal.
+12. As a user, I want to calculate the calorie content of each meal so that I can adjust my calorie intake for the next meal.
 
- 13. As a user, I want to identify food by taking a picture so I don't need to manually enter information about the food.
+13. As a user, I want to identify food by taking a picture so I don't need to manually enter information about the food.
