@@ -2,9 +2,12 @@
 We hope that through this software to help users to establish a healthy eating plan, reduce the burden of the user's body. We will recommend a suitable diet for users based on their body fat percentage.
 
 Our stakeholders are users, developers.
+
 Aspects we pay more attention to:
 1.Statistics and calculation of calorie intake and consumption.
+
 2.Classification and analysis of food types.
+
 3.Integrated approach to recommended recipes.
 # Features
 
