@@ -25,9 +25,9 @@ As a user, I want to mark the foods I favor so that I can complete the recommend
 
 As a user, I want to mark the foods I hate so that I can complete the recommended diet plan more easily.
 
-As a user, I want to 
+As a user, I want to enter the basic body information so I can get my daily static consumption. 
 
-As a user, I want to
+As a user, I want to software can remind me to update my body data so that my diet plan can be adjusted to meet my body's needs in a timely manner.
 
 As a user, I want to
 
