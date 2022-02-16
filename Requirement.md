@@ -29,6 +29,6 @@ As a user, I want to enter the basic body information so I can get my daily stat
 
 As a user, I want to software can remind me to update my body data so that my diet plan can be adjusted to meet my body's needs in a timely manner.
 
-As a user, I want to
+As a user, I want to  record the calories consumed through exercise, so the system can better analyze the user's personal situation.
 
-As a user, I want to
+As a user, I want to  upload the nutritional distribution of food intake, so I can get more reasonable recommended food.
