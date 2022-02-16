@@ -11,7 +11,17 @@ Aspects we pay more attention to:
 
 3.Integrated approach to recommended recipes.
 # Features
+Calculate the user's metabolism
 
+Input the user’s information
+
+Choosing the type of diet plan
+
+Calculate the calories of each meal
+
+Synchronize with the user's smart device data
+
+Matching food information in the database by taking photos
 # User Stories
 1. As a user, I want to sign-up so that I can use Calorie Shopping App.
 
