@@ -50,9 +50,7 @@ Description of activities in past week and who was involved
 * Status Meeting: 02/21/2022 at 16:30 PM
 
 ## Team Project Decisions:
-
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+No Team Project Decision.
 
 ## Other Comments:
 No other comments
