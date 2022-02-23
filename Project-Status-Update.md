@@ -25,8 +25,7 @@ week Chai will be trying to resolve those issues.
 
 ## Team Goals for the upcoming week: 
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+We hope to finish what Sprint1 is going to do, based on the team's performance in the last two weeks. Adjust Sprint2 appropriately.
 
 
  
