@@ -31,7 +31,7 @@ main goal is to finish the get the time feature.
 
  
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
 * **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
      **Next week:** compete the testing pipeline 
@@ -46,8 +46,9 @@ _For each team member, describe what work was done in the past week, how it cont
 
 Description of activities in past week and who was involved
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Working group meeting 2/18/2022 All
+* Pair programming 
+* Status Meeting: 02/21/2022 at 16:30 PM
 
 ## Team Project Decisions:
 
