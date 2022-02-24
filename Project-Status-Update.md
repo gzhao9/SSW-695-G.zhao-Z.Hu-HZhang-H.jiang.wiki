@@ -26,8 +26,8 @@ We hope to finish what Sprint1 is going to do, based on the team's performance i
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **Next week:** compete the testing pipeline 
+* **Gengwu Zhao**: Worked on Write demo, able to record and retrieve users' diet records through CSV files. 
+     **Next week:** Complete the recording of user exercise information 
 
 
 * **Hao Jiang**: Worked on building a database .
