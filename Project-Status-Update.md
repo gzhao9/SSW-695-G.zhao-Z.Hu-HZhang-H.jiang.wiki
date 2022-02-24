@@ -15,9 +15,7 @@ Having trouble with USDA food API, we need some time to learn the way to use API
 
 
 ## Team Status Summary:
-We are making good progress in figuring out how to blah blah blah.  We are having 
-trouble deploying the app using the automated tool that we planned to use.    This 
-week Chai will be trying to resolve those issues. 
+Since the database has not been established, we will save some information collected so far into CSV.
 
 ## Team Goals for the upcoming week: 
 
