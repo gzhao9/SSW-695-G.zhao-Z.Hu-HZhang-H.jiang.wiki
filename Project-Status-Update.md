@@ -39,6 +39,9 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Zhiang Hu**: Worked on Sort out the connection logic between modules.
      **Next week:** be able to Complete the connection between some block systems.
 
+* **Shengping Xu**: Worked on studying the mechanism of React.js and building the login page
+     **Next week:** Complete the login page and user data collection page, try to implement the communication between front-end and back-end.
+
 
 ## Past week team activities:
 
