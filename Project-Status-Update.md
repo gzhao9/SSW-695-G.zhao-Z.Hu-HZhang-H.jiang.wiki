@@ -4,13 +4,10 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+- Food Data 20%
+- Calculate the user's body fat percentage of 60%
+- Collect user data 80%
+
 
 ## Current Project Status:   _GREEN / AMBER / RED_
 
