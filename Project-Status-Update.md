@@ -36,6 +36,9 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hengyuan Zhang**: Worked on record the food data from USDA website, learned how to use the API the web gave.
      **Next week:** be able to complete the food data read and write through API.
 
+* **Zhiang Hu**: Worked on Sort out the connection logic between modules.
+     **Next week:** be able to Complete the connection between some block systems.
+
 
 ## Past week team activities:
 
