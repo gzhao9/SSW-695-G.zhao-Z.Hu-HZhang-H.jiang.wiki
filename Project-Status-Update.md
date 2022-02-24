@@ -30,8 +30,8 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** compete the testing pipeline 
 
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Hao Jiang**: Worked on building a database .
+     **Next week:** be able to use the database storage information.
 
 * **Hengyuan Zhang**: Worked on record the food data from USDA website, learned how to use the API the web gave.
      **Next week:** be able to complete the food data read and write through API.
