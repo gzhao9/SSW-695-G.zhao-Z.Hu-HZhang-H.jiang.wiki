@@ -9,10 +9,9 @@
 - Collect user data 80%
 
 
-## Current Project Status:   _GREEN / AMBER / RED_
+## Current Project Status:   AMBER
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+Having trouble with USDA food API, we need some time to learn the way to use API. If we solve that we will be back on track 
 
 
 ## Team Status Summary:
