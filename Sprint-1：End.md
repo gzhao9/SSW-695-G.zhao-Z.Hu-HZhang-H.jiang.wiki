@@ -1,6 +1,6 @@
-# Project Status Update:   BIG BEN 
-## _Middle / End_ of Sprint N
-## Date:  2/20/2022
+# Project Status Update:   Calorie Shopping 
+## End of Sprint 1
+## Date:  3/03/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
