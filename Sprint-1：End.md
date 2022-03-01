@@ -43,11 +43,8 @@ _For each team member, describe what work was done in the past week, how it cont
 
 
 ## Past week team activities:
+* Working group meeting 2/24/2022 All
 
-Description of activities in past week and who was involved
-
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
 
 ## Team Project Decisions:
 No Team Project Decision.
