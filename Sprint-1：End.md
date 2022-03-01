@@ -46,7 +46,7 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hao Jiang**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
 
-* **Shengpin Xu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Shengping Xu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
 
 
