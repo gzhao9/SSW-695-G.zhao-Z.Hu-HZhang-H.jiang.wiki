@@ -3,26 +3,24 @@
 ## Date:  3/03/2022
 ## Major Project Feature Summary:
 
-**Sprint 1 Feature % completed to date**
-- Food Data 100%
-- Calculate the user's body fat percentage of 100%
-- Collect user data 100%
+**Major Project Feature % completed to date**
+- Serach Food Data 10%
+- Calculate the user's body fat percentage of 20%
+- Collect user data 20%
+- Make a meal plan 0%
 
-## Current Project Status:   _GREEN / AMBER / RED_
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+## Current Project Status:   AMBER 
+
+Since we haven't used Flask, the backend framework requires us to learn about it.
 
 
 ## Team Status Summary:
-We are making good progress in figuring out how to blah blah blah.  We are having 
-trouble deploying the app using the automated tool that we planned to use.    This 
-week Chai will be trying to resolve those issues. 
+We haven't learned how to use JS files yet, and data still needs to be stored in CSV. 
 
 ## Team Goals for the upcoming week: 
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+Learn the relevant list of knowledge like Flask.  
 
 
  
