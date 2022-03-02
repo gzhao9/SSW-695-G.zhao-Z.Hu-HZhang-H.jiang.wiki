@@ -3,10 +3,11 @@
 ## Date:  2/23/2022
 ## Major Project Feature Summary:
 
-**Sprint 1 Feature % completed to date**
-- Food Data 20%
-- Calculate the user's body fat percentage of 60%
-- Collect user data 80%
+**Major Project Feature % completed to date**
+- Serach Food Data 5%
+- Calculate the user's body fat percentage of 5%
+- Collect user data 5%
+- Make a meal plan 0%
 
 
 ## Current Project Status:   AMBER
