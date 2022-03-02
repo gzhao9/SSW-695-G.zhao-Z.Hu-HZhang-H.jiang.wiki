@@ -3,7 +3,7 @@
 ## Date:  2/23/2022
 ## Major Project Feature Summary:
 
-**Major Project Feature % completed to date**
+**Sprint 1 Feature % completed to date**
 - Food Data 20%
 - Calculate the user's body fat percentage of 60%
 - Collect user data 80%
