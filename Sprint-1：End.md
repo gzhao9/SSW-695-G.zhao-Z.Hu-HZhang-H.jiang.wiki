@@ -3,14 +3,10 @@
 ## Date:  3/03/2022
 ## Major Project Feature Summary:
 
-**Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+**Sprint 1 Feature % completed to date**
+- Food Data 100%
+- Calculate the user's body fat percentage of 100%
+- Collect user data 100%
 
 ## Current Project Status:   _GREEN / AMBER / RED_
 
