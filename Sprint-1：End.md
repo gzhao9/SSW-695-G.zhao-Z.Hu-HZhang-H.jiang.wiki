@@ -35,8 +35,8 @@ Learn the relevant list of knowledge like Flask.
 * **Hengyuan Zhang**: learn JS file, worked on write USDA api JS file.
      **Next week:** connect JS with main program.
 
-* **Zhiang Hu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Zhiang Hu**: Sort out and check the completion status of sprint 1 software requirements
+     **Next week:** Start planning the demand realization plan for sprint 2.
 
 * **Hao Jiang**: Develop the development plan and develop the test plan.
      **Next week:** be able to run some tests
