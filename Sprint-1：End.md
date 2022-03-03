@@ -28,7 +28,7 @@ Learn the relevant list of knowledge like Flask.
  
 ## Individual Team Member Status:
 
-* **Gengwu Zaho**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
+* **Gengwu Zhao**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
      **Next week:** Change the CSV file to the database. Also realize the function of recording user sports to database/CSV files. 
 
 
@@ -38,8 +38,9 @@ Learn the relevant list of knowledge like Flask.
 * **Zhiang Hu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
 
-* **Hao Jiang**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Hao Jiang**: Develop the development plan and develop the test plan.
+     **Next week:** be able to run some tests
+
 
 * **Shengping Xu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
