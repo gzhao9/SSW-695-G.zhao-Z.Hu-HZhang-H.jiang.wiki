@@ -42,8 +42,8 @@ Learn the relevant list of knowledge like Flask.
      **Next week:** be able to run some tests
 
 
-* **Shengping Xu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Shengping Xu**: Using the stagging command to reconstruct the front-end file. Componentized the whole program. Build the initial sign-in page and sign-up page.
+     **Next week:** Learn the mechanism of React router. Build the user information collection page. Try to transfer messages with the back end.
 
 
 
