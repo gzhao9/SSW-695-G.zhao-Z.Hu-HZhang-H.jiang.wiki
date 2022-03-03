@@ -32,8 +32,8 @@ Learn the relevant list of knowledge like Flask.
      **Next week:** Change the CSV file to the database. Also realize the function of recording user sports to database/CSV files. 
 
 
-* **Hengyuan Zhang**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Hengyuan Zhang**: learn JS file, worked on write USDA api JS file.
+     **Next week:** connect JS with main program.
 
 * **Zhiang Hu**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
