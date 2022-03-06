@@ -32,7 +32,7 @@ Calories Shopping will ask new users for their height, weight, age and gender, b
 
 1. The app should be available 24 hours per day and 7 days per week unless the server is under maintenance.
 
-2. If the system breaks down, it should be restarted in 20 seconds.
+2. If the system breaks down, it should be restarted in 15 seconds.
 
 ### Performance
 
