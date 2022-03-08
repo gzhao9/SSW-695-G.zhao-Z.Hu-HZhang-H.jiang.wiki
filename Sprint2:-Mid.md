@@ -1,13 +1,12 @@
 # Project Status Update:   Calorie Shopping 
 ## Middle of Sprint 2
-## Date:  2/23/2022
+## Date:  3/07/2022
 ## Major Project Feature Summary:
-
-**Major Project Feature % completed to date**
-- Serach Food Data 5%
-- Calculate the user's body fat percentage of 5%
-- Collect user data 5%
-- Make a meal plan 0%
+- Get the user information from React and store it in the database
+- The user's diet information of the day is obtained from the background and displayed on the Web interface
+- Get basic food information from the Web page and store it in the database
+- When adding a new food, decide whether to make a recommendation against it based on the day's eating record
+- Can manually input user movement information through the terminal and collect statistics into a CSV file
 
 
 ## Current Project Status:   AMBER
