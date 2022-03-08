@@ -1,5 +1,5 @@
 # Project Status Update:   Calorie Shopping 
-## Middle of Sprint 1
+## Middle of Sprint 2
 ## Date:  2/23/2022
 ## Major Project Feature Summary:
 
