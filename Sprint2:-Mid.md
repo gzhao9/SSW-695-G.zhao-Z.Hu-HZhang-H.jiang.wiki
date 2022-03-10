@@ -11,7 +11,7 @@
 
 ## Current Project Status:   AMBER
 
-We are learning relevant knowledge recently, so the project has not made progress at present.
+We are learning about the application, how to link user data to the database, and how to manually input user motion information at the terminal and display the information.
 
 
 ## Team Status Summary:
