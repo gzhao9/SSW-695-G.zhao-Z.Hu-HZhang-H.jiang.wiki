@@ -15,7 +15,7 @@ We are learning about the application, how to link user data to the database, an
 
 
 ## Team Status Summary:
-Since the database has not been established, we will save some information collected so far into CSV.
+Try to extract the user information from the background using CSV file after establishing the available database.
 
 ## Team Goals for the upcoming week: 
 
