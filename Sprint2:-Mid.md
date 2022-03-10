@@ -19,7 +19,7 @@ Try to extract the user information from the background using CSV file after est
 
 ## Team Goals for the upcoming week: 
 
-We hope to finish what Sprint1 is going to do, based on the team's performance in the last two weeks. Adjust Sprint2 appropriately.
+Start to design the completion plan of sprint 2, and sort out and maintain the current problems.
 
 
  
