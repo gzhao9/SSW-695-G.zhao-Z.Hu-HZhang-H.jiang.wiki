@@ -11,7 +11,7 @@
 
 ## Current Project Status:   AMBER
 
-Having trouble with USDA food API, we need some time to learn the way to use API. If we solve that we will be back on track 
+We are learning relevant knowledge recently, so the project has not made progress at present.
 
 
 ## Team Status Summary:
