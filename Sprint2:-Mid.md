@@ -2,11 +2,11 @@
 ## Middle of Sprint 2
 ## Date:  3/07/2022
 ## Major Project Feature Summary:
-- Get the user information from React and store it in the database
-- The user's diet information of the day is obtained from the background and displayed on the Web interface
-- Get basic food information from the Web page and store it in the database
-- When adding a new food, decide whether to make a recommendation against it based on the day's eating record
-- Can manually input user movement information through the terminal and collect statistics into a CSV file
+- Implement the function of Obtaining user information from front-end and store it in the database
+- Implement the function of Obtaining the dietary information of the user on that day from the background and display it to the web interface
+- Implement the function of getting the basic information of food from the web page and store it in the database
+- Implement the function of When adding new food, decide whether to give suggestions not recommended according to the dietary records of the day.
+- Implement the function of Manually input the user's motion information through the terminal and count it into the CSV file
 
 
 ## Current Project Status:   AMBER
