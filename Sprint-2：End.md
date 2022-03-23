@@ -15,11 +15,11 @@ We are learning about the application, how to link user data to the database, an
 
 
 ## Team Status Summary:
-We originally planned to set up the database in Sprint2, but the database has not been set up yet, so we need to improve the progress.
+In sprint 2, the related functions of the front-end and back-end have been relatively complete. The problem we encounter is that we can't find a suitable method to interact with the front-end and back-end, which is a problem we will continue to solve.
 
 ## Team Goals for the upcoming week: 
 
-Start to design the completion plan of sprint 2, and sort out and maintain the current problems.
+Sort out, improve and test the functions that can be realized in sprint 2, and supplement or review the integrity of the parts that have not been realized. After completing these works, we will begin to prepare the contents of sprint 3.
 
 
  
