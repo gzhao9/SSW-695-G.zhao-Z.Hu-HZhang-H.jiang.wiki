@@ -1,0 +1,56 @@
+# Project Status Update:   Calorie Shopping 
+## End of Sprint 2
+## Date:  3/023/2022
+## Major Project Feature Summary:
+- Implement the function of Obtaining user information from front-end and store it in the database
+- Implement the function of Obtaining the dietary information of the user on that day from the background and display it to the web interface
+- Implement the function of getting the basic information of food from the web page and store it in the database
+- Implement the function of When adding new food, decide whether to give suggestions not recommended according to the dietary records of the day.
+- Implement the function of Manually input the user's motion information through the terminal and count it into the CSV file
+
+
+## Current Project Status:   AMBER
+
+We are learning about the application, how to link user data to the database, and how to manually input user motion information at the terminal and display the information.
+
+
+## Team Status Summary:
+Try to extract the user information from the background using CSV file after establishing the available database.
+
+## Team Goals for the upcoming week: 
+
+Start to design the completion plan of sprint 2, and sort out and maintain the current problems.
+
+
+ 
+## Individual Team Member Status:
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
+
+* **Gengwu Zhao**: Worked on Write demo, able to record and retrieve users' diet records through CSV files. 
+     **Next week:** Complete the recording of user exercise information 
+
+
+* **Hao Jiang**: Worked on making a development plan.
+     **Next week:** be able to Complete the development plan.
+
+* **Hengyuan Zhang**: Worked on record the food data from USDA website, learned how to use the API the web gave.
+     **Next week:** be able to complete the food data read and write through API.
+
+* **Zhiang Hu**: Worked on Sort out the connection logic between modules.
+     **Next week:** be able to Complete the connection between some block systems.
+
+* **Shengping Xu**: Worked on studying the mechanism of React.js and building the login page
+     **Next week:** Complete the login page and user data collection page, try to implement the communication between front-end and back-end.
+
+
+## Past week team activities:
+
+Description of activities in past week and who was involved
+
+* Working group meeting 3/06/2022 All
+
+## Team Project Decisions:
+No Team Project Decision.
+
+## Other Comments:
+No other comments
