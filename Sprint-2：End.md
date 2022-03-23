@@ -15,7 +15,7 @@ We are learning about the application, how to link user data to the database, an
 
 
 ## Team Status Summary:
-Try to extract the user information from the background using CSV file after establishing the available database.
+We originally planned to set up the database in Sprint2, but the database has not been set up yet, so we need to improve the progress.
 
 ## Team Goals for the upcoming week: 
 
