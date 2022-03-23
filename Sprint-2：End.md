@@ -47,7 +47,7 @@ _For each team member, describe what work was done in the past week, how it cont
 
 Description of activities in past week and who was involved
 
-* Working group meeting 3/06/2022 All
+* Working group meeting 3/19/2022 All
 
 ## Team Project Decisions:
 No Team Project Decision.
