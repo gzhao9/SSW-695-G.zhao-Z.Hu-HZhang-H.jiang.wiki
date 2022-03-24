@@ -33,8 +33,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
      **Next week:** be able to finish Sprint2 with some progress and start Sprint3.
 
-* **Hengyuan Zhang**: Worked on record the food data from USDA website, learned how to use the API the web gave.
-     **Next week:** be able to complete the food data read and write through API.
+* **Hengyuan Zhang**: Work on build Flask.
+     **Next week:** Start to work on build database
 
 * **Zhiang Hu**: Mainly completed the requirements analysis and test function in sprint 2。
      **Next week:** Start preparing and planning to start sprint3.
