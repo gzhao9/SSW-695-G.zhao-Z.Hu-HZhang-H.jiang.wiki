@@ -19,9 +19,7 @@ Choosing the type of diet plan
 
 Calculate the calories of each meal
 
-Synchronize with the user's smart device data
-
-Matching food information in the database by taking photos
+Matching food information by call food API
 # User Stories
 1. As a user, I want to sign-up so that I can use Calorie Shopping App.
 
