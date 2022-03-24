@@ -11,7 +11,7 @@
 
 ## Current Project Status:   AMBER
 
-We are learning about the application, how to link user data to the database, and how to manually input user motion information at the terminal and display the information.
+We still have some problem on database and integration between Flask and React.
 
 
 ## Team Status Summary:
