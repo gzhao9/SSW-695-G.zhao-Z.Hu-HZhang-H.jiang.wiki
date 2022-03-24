@@ -39,8 +39,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Zhiang Hu**: Mainly completed the requirements analysis and test function in sprint 2。
      **Next week:** Start preparing and planning to start sprint3.
 
-* **Shengping Xu**: Worked on studying the mechanism of React.js and building the login page
-     **Next week:** Complete the login page and user data collection page, try to implement the communication between front-end and back-end.
+* **Shengping Xu**: Refactor all pages into function components; Redesign the front end route; Implement 6 pages with Ant Design. 
+     **Next week:** Implement the communication between the front-end and the server-end.
 
 
 ## Past week team activities:
