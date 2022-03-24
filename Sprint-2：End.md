@@ -30,8 +30,8 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** Complete the recording of user exercise information 
 
 
-* **Hao Jiang**: Worked on making a development plan.
-     **Next week:** be able to Complete the development plan.
+* **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
+     **Next week:** be able to finish Sprint2 with some progress and start Sprint3.
 
 * **Hengyuan Zhang**: Worked on record the food data from USDA website, learned how to use the API the web gave.
      **Next week:** be able to complete the food data read and write through API.
