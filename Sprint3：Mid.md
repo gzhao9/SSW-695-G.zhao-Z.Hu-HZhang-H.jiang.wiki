@@ -33,8 +33,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
      **Next week:** be able to solve some problems during Sprint3.
 
-* **Hengyuan Zhang**: Work on build Flask.
-     **Next week:** Start to work on build database
+* **Hengyuan Zhang**: Work on build database.
+     **Next week:** Refine database
 
 * **Zhiang Hu**: Ask and confirm the completion status and progress of each part of the project, and prepare to start the demand analysis and function test of sprint 3.
      **Next week:** ： Complete the requirements analysis and function test of sprint 3..
