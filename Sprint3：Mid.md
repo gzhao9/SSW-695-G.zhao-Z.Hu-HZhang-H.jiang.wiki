@@ -34,7 +34,7 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** be able to deal with the remaining issues from the previous phase.
 
 * **Hengyuan Zhang**: Work on build database.
-     **Next week:** Refine database
+     **Next week:** Refine database, add sport part through API
 
 * **Zhiang Hu**: Ask and confirm the completion status and progress of each part of the project, and prepare to start the demand analysis and function test of sprint 3.
      **Next week:** ： Complete the requirements analysis and function test of sprint 3..
