@@ -26,12 +26,12 @@ Complete the contents of sprint3 and the corresponding test parts. Due to the pr
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Gengwu Zhao**: Worked on Write demo, able to record and retrieve users' diet records through CSV files. 
-     **Next week:** Complete the recording of user exercise information 
+* **Gengwu Zhao**: Deploy the project to JCP and write the demo contents into Flask. 
+     **Next week:** Finish the rest of the work 
 
 
 * **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
-     **Next week:** be able to solve some problems during Sprint3.
+     **Next week:** be able to deal with the remaining issues from the previous phase.
 
 * **Hengyuan Zhang**: Work on build database.
      **Next week:** Refine database
