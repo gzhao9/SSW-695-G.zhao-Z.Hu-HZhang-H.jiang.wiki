@@ -2,11 +2,8 @@
 ## Mid of Sprint 3
 ## Date:  3/30/2022
 ## Major Project Feature Summary:
-- Implement the function of getting the user's sports information of the day from the background and display it to the web interface
-- Implement the function of Searching the food name on the web page and find the corresponding food information in the database
-- Implement the function of getting the basic information of motion from the web page and store it in the database
-- Implement the function of optimizing the database relationship and make the UML diagram of the database
-
+- Implement the function: add new user; use user's information to calculate total calorie; calculate daily calorie intake; calculate remain calorie and give advice.
+- Package information and ready to post at front-end
 
 
 ## Current Project Status:   AMBER
