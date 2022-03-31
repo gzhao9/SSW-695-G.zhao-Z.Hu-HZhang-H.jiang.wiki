@@ -11,15 +11,15 @@
 
 ## Current Project Status:   AMBER
 
-We still have some problem on database and integration between Flask and React.
+At present, the planned function module of Sprint 2 has been completed and is preparing to complete the function content of sprint 3.
 
 
 ## Team Status Summary:
-In sprint 2, the related functions of the front-end and back-end have been relatively complete. The problem we encounter is that we can't find a suitable method to interact with the front-end and back-end, which is a problem we will continue to solve.
+After completing part of the function test of sprint 2, we have also found a method to solve the database link and page Jump. At present, the problem we need to focus on is the interaction between the front end and the back end.
 
 ## Team Goals for the upcoming week: 
 
-Sort out, improve and test the functions that can be realized in sprint 2, and supplement or review the integrity of the parts that have not been realized. After completing these works, we will begin to prepare the contents of sprint 3.
+Complete the contents of sprint3 and the corresponding test parts. Due to the problems involved in some functions, we have completed some contents of sprint4. Therefore, what we need to do next is to complete a higher degree of front-end and back-end interaction.
 
 
  
@@ -36,8 +36,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hengyuan Zhang**: Work on build Flask.
      **Next week:** Start to work on build database
 
-* **Zhiang Hu**: Mainly completed the requirements analysis and test function in sprint 2。
-     **Next week:** Start preparing and planning to start sprint3.
+* **Zhiang Hu**: Ask and confirm the completion status and progress of each part of the project, and prepare to start the demand analysis and function test of sprint 3.
+     **Next week:** ： Complete the requirements analysis and function test of sprint 3..
 
 * **Shengping Xu**: Refactor all pages into function components; Redesign the front end route; Implement 6 pages with Ant Design. 
      **Next week:** Implement the communication between the front-end and the server-end.
