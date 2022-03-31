@@ -4,7 +4,7 @@
 ## Major Project Feature Summary:
 - Implement the function: add new user; use user's information to calculate total calorie; calculate daily calorie intake; calculate remain calorie and give advice.
 - Package information and ready to post at front-end
-
+- Add information pages
 
 ## Current Project Status:   AMBER
 
