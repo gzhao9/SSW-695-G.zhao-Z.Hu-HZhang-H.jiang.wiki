@@ -11,7 +11,7 @@
 
 ## Current Project Status:   AMBER
 
-At present, the planned function module of Sprint 2 has been completed and is preparing to complete the function content of sprint 3.
+Still need integration between back and front. 
 
 
 ## Team Status Summary:
