@@ -12,11 +12,11 @@ Still need integration between back and front.
 
 
 ## Team Status Summary:
-After completing part of the function test of sprint 2, we have also found a method to solve the database link and page Jump. At present, the problem we need to focus on is the interaction between the front end and the back end.
+At present, the problem we need to focus on is the interaction between the front end and the back end. All the project need to delopye on GCP which haven't finish compeletly.
 
 ## Team Goals for the upcoming week: 
 
-Complete the contents of sprint3 and the corresponding test parts. Due to the problems involved in some functions, we have completed some contents of sprint4. Therefore, what we need to do next is to complete a higher degree of front-end and back-end interaction.
+Try to integrate back and front at localhost, then try to deploye it at GCP.
 
 
  
