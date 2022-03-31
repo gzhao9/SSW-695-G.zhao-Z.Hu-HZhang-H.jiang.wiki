@@ -2,11 +2,11 @@
 ## Mid of Sprint 3
 ## Date:  3/30/2022
 ## Major Project Feature Summary:
-- Implement the function of Obtaining user information from front-end
-- Implement the function of Obtaining the dietary information of the user on that day from the background and display it to the web interface
-- Implement the function of getting the basic information of food from the web page
-- Implement the function of When adding new food, decide whether to give suggestions not recommended according to the dietary records of the day.
-- Implement the function of Manually input the user's motion information through the terminal and count it into the CSV file
+- Implement the function of getting the user's sports information of the day from the background and display it to the web interface
+- Implement the function of Searching the food name on the web page and find the corresponding food information in the database
+- Implement the function of getting the basic information of motion from the web page and store it in the database
+- Implement the function of optimizing the database relationship and make the UML diagram of the database
+
 
 
 ## Current Project Status:   AMBER
