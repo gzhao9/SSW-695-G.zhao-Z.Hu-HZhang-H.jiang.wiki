@@ -39,8 +39,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Zhiang Hu**: Ask and confirm the completion status and progress of each part of the project, and prepare to start the demand analysis and function test of sprint 3.
      **Next week:** ： Complete the requirements analysis and function test of sprint 3..
 
-* **Shengping Xu**: Refactor all pages into function components; Redesign the front end route; Implement 6 pages with Ant Design. 
-     **Next week:** Implement the communication between the front-end and the server-end.
+* **Shengping Xu**: Build the UserInfo Page; Implement the communication between React and Flask. 
+     **Next week:** Build Meal Info Page and Exercise Page.
 
 
 ## Past week team activities:
