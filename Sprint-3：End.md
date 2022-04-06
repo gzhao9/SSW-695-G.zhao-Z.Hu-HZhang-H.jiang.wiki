@@ -28,7 +28,7 @@ _For each team member, describe what work was done in the past week, how it cont
 
 
 * **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
-     **Next week:** be able to deal with the remaining issues from the previous phase.
+     **Next week:** be able to test some functions.
 
 * **Hengyuan Zhang**: Work on build database.
      **Next week:** Refine database, add sport part through API
