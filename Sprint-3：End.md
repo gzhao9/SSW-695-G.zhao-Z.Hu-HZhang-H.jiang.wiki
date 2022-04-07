@@ -27,7 +27,7 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** Finish the rest of the work 
 
 
-* **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
+* **Hao Jiang**: Fix problems in SprintMid3.
      **Next week:** be able to test some functions.
 
 * **Hengyuan Zhang**: Work on build database.
