@@ -8,7 +8,7 @@
 
 ## Current Project Status:   AMBER
 
-Still need integration between back and front. 
+The database is successfully established. Still need integration between back and front. 
 
 
 ## Team Status Summary:
