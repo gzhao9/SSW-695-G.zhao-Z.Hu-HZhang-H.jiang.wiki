@@ -34,7 +34,7 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** Refine database, add sport part through API
 
 * **Zhiang Hu**: confirm the completion status and progress of each part , and complete part of the demand analysis and function test of sprint 3.
-     **Next week:** ： Complete the requirements analysis and function test of sprint 4..
+     **Next week:** ： Try to start the requirements analysis and function test of sprint 4..
 
 * **Shengping Xu**: Build the Meal Info Page; Implement the communication between React and Flask. 
      **Next week:** Build Exercise Page.
