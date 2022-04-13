@@ -2,7 +2,7 @@
 ## Mid of Sprint 4
 ## Date:  4/08/2022
 ## Major Project Feature Summary:
-- Implement the function: add new user; use user's information to calculate total calorie; calculate daily calorie intake; calculate remain calorie and give advice.
+- Realize the improvement of most databases.
 - Package information and ready to post at front-end
 - Add information pages
 
