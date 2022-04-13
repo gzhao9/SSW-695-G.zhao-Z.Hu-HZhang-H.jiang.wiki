@@ -12,7 +12,7 @@ Still need integration between back and front.
 
 
 ## Team Status Summary:
-At present, the problem we need to focus on is the interaction between the front end and the back end. All the project need to delopye on GCP which haven't finish compeletly.
+We identified the number of pages and tested some of the features of calorie shopping.
 
 ## Team Goals for the upcoming week: 
 
