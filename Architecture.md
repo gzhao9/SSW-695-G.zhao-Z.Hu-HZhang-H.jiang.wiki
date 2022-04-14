@@ -20,7 +20,7 @@ Calories Shopping will ask new users for their height, weight, age and gender, b
 ## High-level Context view
 ![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/System%20Context%20diagram.png?raw=true)
 ## Container view
-![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/Container%20diagram.png?raw=true)
+![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/Demo/images/Container%20diagram.png)
 ## Component diagram
 ![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/Demo/images/Component%20diagram.png)
 # Non-functional requirements
