@@ -3,20 +3,21 @@
 ## Date:  4/08/2022
 ## Major Project Feature Summary:
 - Realize the improvement of most databases.
-- Package information and ready to post at front-end
-- Add information pages
+- Complete diet and exercise information and give suggestions function.
+- Improve the function interface & Integrity of almost pages.
+- Optimize the jump function of each page.
 
 ## Current Project Status:   AMBER
 
-Still need integration between back and front. 
+Solve and improve the remaining few bugs ，and complete more comprehensive testing of main functions and other functions. 
 
 
 ## Team Status Summary:
-We identified the number of pages and tested some of the features of calorie shopping.
+Organize, optimize and reconstruct the whole project to make the page structure clearer, repeat the page merging, complete the page display and functions, redefine the interface of each function and classify it to avoid possible confusion caused by calling.
 
 ## Team Goals for the upcoming week: 
 
-Try to integrate back and front at localhost, then try to deploye it at GCP.
+We're going to query better algorithms for calories and health. Conduct a more comprehensive functional test.
 
 
  
