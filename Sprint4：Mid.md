@@ -34,8 +34,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hengyuan Zhang**: Work on build database.
      **Next week:** Refine database, add sport part through API
 
-* **Zhiang Hu**: Ask and confirm the completion status and progress of each part of the project, and prepare to start the demand analysis and function test of sprint 3.
-     **Next week:** ： Complete the requirements analysis and function test of sprint 3..
+* **Zhiang Hu**: Confirm the availability of page Jump, API call and various information call functions.
+     **Next week:** ： Prepare to assist in completing the more comprehensive functional test section.
 
 * **Shengping Xu**: Build the UserInfo Page; Implement the communication between React and Flask. 
      **Next week:** Build Meal Info Page and Exercise Page.
