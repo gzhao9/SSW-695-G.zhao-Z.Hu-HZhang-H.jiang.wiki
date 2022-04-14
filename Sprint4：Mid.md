@@ -24,15 +24,15 @@ We're going to query better algorithms for calories and health. Conduct a more c
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Gengwu Zhao**: Deploy the project to JCP and write the demo contents into Flask. 
+* **Gengwu Zhao**: finish intigration by design API, call function and deal with data.
      **Next week:** Finish the rest of the work 
 
 
 * **Hao Jiang**: Coordinate the return format required by the front end and the back end， and determine the page.
      **Next week:** be able to deal with the remaining issues from the previous phase.
 
-* **Hengyuan Zhang**: Work on build database.
-     **Next week:** Refine database, add sport part through API
+* **Hengyuan Zhang**: finish the function by using SQL statement
+     **Next week:** work on sport function, suggestion function.
 
 * **Zhiang Hu**: Confirm the availability of page Jump, API call and various information call functions.
      **Next week:** ： Prepare to assist in completing the more comprehensive functional test section.
