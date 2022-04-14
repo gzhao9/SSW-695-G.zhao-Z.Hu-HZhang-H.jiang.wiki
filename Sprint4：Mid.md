@@ -28,7 +28,7 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** Finish the rest of the work 
 
 
-* **Hao Jiang**: Follow up the development progress of the project, assign tasks and prepare corresponding tests.
+* **Hao Jiang**: Coordinate the return format required by the front end and the back end to determine the page.
      **Next week:** be able to deal with the remaining issues from the previous phase.
 
 * **Hengyuan Zhang**: Work on build database.
