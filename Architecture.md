@@ -22,7 +22,7 @@ Calories Shopping will ask new users for their height, weight, age and gender, b
 ## Container view
 ![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/Container%20diagram.png?raw=true)
 ## Component diagram
-![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/main/images/Component%20diagram.png?raw=true)
+![](https://github.com/gzhao9/SSW-695-G.zhao-Z.Hu-HZhang-H.jiang/blob/Demo/images/Component%20diagram.png)
 # Non-functional requirements
 ### Accessibility
 
