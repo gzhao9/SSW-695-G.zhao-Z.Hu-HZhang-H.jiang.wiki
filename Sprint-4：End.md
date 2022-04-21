@@ -37,8 +37,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Zhiang Hu**: Confirm the availability of page Jump, API call and various information call functions.
      **Next week:** ： Prepare to assist in completing the more comprehensive functional test section.
 
-* **Shengping Xu**: Build the UserInfo Page; Implement the communication between React and Flask. 
-     **Next week:** Build Meal Info Page and Exercise Page.
+* **Shengping Xu**: Build the front-end code into a production package to deploy on the GCP. 
+     **Next week:** Finish building the rest part of the front-end code.
 
 
 ## Past week team activities:
