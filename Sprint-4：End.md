@@ -9,7 +9,7 @@
 
 ## Current Project Status:   AMBER
 
-Solve and improve the remaining few bugs and complete more comprehensive testing of main functions and other functions. 
+We are looking for another suitable platform to replace GCP, the cost of GCP has reached nearly 600 dollars in less than half a month.
 
 
 ## Team Status Summary:
