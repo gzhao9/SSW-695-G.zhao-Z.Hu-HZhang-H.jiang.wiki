@@ -28,8 +28,8 @@ _For each team member, describe what work was done in the past week, how it cont
      **Next week:** Finish the rest of the work 
 
 
-* **Hao Jiang**: Coordinate the return format required by the front end and the back end， and determine the page.
-     **Next week:** be able to deal with the remaining issues from the previous phase.
+* **Hao Jiang**: Search for a more appropriate calorie algorithm to enrich the dietary advice provided to users.
+     **Next week:** Prepare Sprint5.
 
 * **Hengyuan Zhang**: finish the function by using SQL statement, finish function unit test.
      **Next week:** work on sport function, suggestion function.
