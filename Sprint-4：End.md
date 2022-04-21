@@ -34,7 +34,7 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Hengyuan Zhang**: finish the function by using SQL statement, finish function unit test.
      **Next week:** work on sport function, suggestion function.
 
-* **Zhiang Hu**: Confirm the availability of page Jump, API call and various information call functions.
+* **Zhiang Hu**: Confirm the availability, practicability and maintainability of the current component composition..
      **Next week:** ： Prepare to assist in completing the more comprehensive functional test section.
 
 * **Shengping Xu**: Build the front-end code into a production package to deploy on the GCP. 
