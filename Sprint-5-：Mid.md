@@ -2,10 +2,9 @@
 ## Mid of Sprint 5
 ## Date:  4/28/2022
 ## Major Project Feature Summary:
-- Realize the improvement of most databases.
-- Complete diet and exercise information and give suggestions function.
-- Improve the function interface & Integrity of almost pages.
-- Optimize the jump function of each page.
+- Complete the deployment of the server.
+- Positioning test and Optimization for the time being.
+- Debugging programs to solve problems that arise.
 
 ## Current Project Status:   AMBER
 
@@ -45,8 +44,8 @@ _For each team member, describe what work was done in the past week, how it cont
 
 Description of activities in past week and who was involved
 
-* Working group meeting 4/09/2022 
-* Working group meeting 4/11/2022 
+* Working group meeting 4/22/2022 
+* Working group meeting 4/25/2022 
 
 ## Team Project Decisions:
 No Team Project Decision.
