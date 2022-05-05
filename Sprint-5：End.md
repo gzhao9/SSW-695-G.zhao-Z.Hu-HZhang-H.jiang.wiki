@@ -1,6 +1,6 @@
 # Project Status Update:   Calorie Shopping 
 ## End of Sprint 5
-## Date:  4/28/2022
+## Date:  5/04/2022
 ## Major Project Feature Summary:
 - Complete the deployment of the server.
 - Positioning test and Optimization for the time being.
