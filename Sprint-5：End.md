@@ -1,0 +1,54 @@
+# Project Status Update:   Calorie Shopping 
+## End of Sprint 5
+## Date:  4/28/2022
+## Major Project Feature Summary:
+- Complete the deployment of the server.
+- Positioning test and Optimization for the time being.
+- Debugging programs to solve problems that arise.
+
+## Current Project Status:   AMBER
+
+We had a problem with the deployment of the server and were looking for a solution. 
+
+
+## Team Status Summary:
+Our project has basically all the features implemented to run on a local server, and we seek to deploy him to the server.
+
+## Team Goals for the upcoming week: 
+
+Have the server successfully deployed and ready for presentation in class the following week.
+
+
+ 
+## Individual Team Member Status:
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
+
+* **Gengwu Zhao**: finish intigration by design API, call function and deal with data. Finish API unit test.
+     **Next week:** Finish the rest of the work 
+
+
+* **Hao Jiang**: Coordinate the return format required by the front end and the back end， and determine the page.
+     **Next week:** be able to deal with the remaining issues from the previous phase.
+
+* **Hengyuan Zhang**: finish the function by using SQL statement, finish function unit test.
+     **Next week:** work on sport function, suggestion function.
+
+* **Zhiang Hu**: Confirm the availability of page Jump, API call and various information call functions.
+     **Next week:** ： Prepare to assist in completing the more comprehensive functional test section.
+
+* **Shengping Xu**: Build the UserInfo Page; Implement the communication between React and Flask. 
+     **Next week:** Build Meal Info Page and Exercise Page.
+
+
+## Past week team activities:
+
+Description of activities in past week and who was involved
+
+* Working group meeting 4/22/2022 
+* Working group meeting 4/25/2022 
+
+## Team Project Decisions:
+No Team Project Decision.
+
+## Other Comments:
+No other comments
