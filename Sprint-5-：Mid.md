@@ -8,15 +8,15 @@
 
 ## Current Project Status:   AMBER
 
-Solve and improve the remaining few bugs ，and complete more comprehensive testing of main functions and other functions. 
+We had a problem with the deployment of the server and were looking for a solution. 
 
 
 ## Team Status Summary:
-Organize, optimize and reconstruct the whole project to make the page structure clearer, repeat the page merging, complete the page display and functions, redefine the interface of each function and classify it to avoid possible confusion caused by calling.
+Our project has basically all the features implemented to run on a local server, and we seek to deploy him to the server.
 
 ## Team Goals for the upcoming week: 
 
-We're going to query better algorithms for calories and health. Conduct a more comprehensive functional test.
+Have the server successfully deployed and ready for presentation in class the following week.
 
 
  
